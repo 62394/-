@@ -89,7 +89,7 @@
     {
       "id": 2,
       "name": "JioTV",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDN8ItRC_sTGvOB5RCGup3AHiHe53bqrbUcWfGL0JjPGhyphenhyphen4qqQbQhoC35v2bLhFwhIt0gX7v6QWmX58kiJn7Mk0UKnZvtoMsdBd3SWpOQCjSxjw1TdukLMl1gJM6DlHBdvmHsl3MEeNlgwTc3hUpl9VHU1PRPXCPFF4MlCOA4NgOefk5koX8qGwBqUZ90/s1600/JioTVappLogo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcvUKR4uGCIEK-Qlawxv6mBi0pvNDa5LpL_oKz-MMv3gqyVy3z-GCM0IFE7JRAoydBoG0cGkDbXCNZPK8Diu3rRj5wBiHavqAFrIoxNAz7UCDmnVU14o5raGuzUuoKMolIsbARxp2mUqtXcRuSuoi4jtSKw0mSfS8nwEurhXj7zbGxqIKbRy8pgQMxkPmc/s1600/JioTV-logo.png",
       "playlist_url": "https://shiny-lake-ee8e.bravex.workers.dev/?ab54dt",
       "cookie_url": ""
     },
@@ -103,7 +103,7 @@
     {
       "id": 4,
       "name": "JioTV+",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieAPg6HEg0KuG4Fl6j0fbkDsKs9tX-4U2Pd3m985ip_J-A7fLk6lWlcg9M4xlg_GZuPjB5ygRsWhLpKkRi0Z-fc9QYftpnhVJ2hzxzcRTl0FHyu7hOXZVEepGAAIjYdOSthOc2hWyhcmCcP0W5Hsvz5KTE48X4GPeY088Pv8UAtMm8KdXSauVptw2imQE/s1600/JioTVPlusappLogo.jpeg",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32BfOcij5y0NkYztgiMZ3AFXmBjXlAIYiuKm2U49BBLqpI4ZWuR92-LA&s=10",
       "playlist_url": "https://falling-fire-22dc.bravex.workers.dev/?ab54dt",
       "cookie_url": ""
     },
@@ -124,21 +124,21 @@
     {
       "id": 7,
       "name": "JioCinema",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2B6aGX-nMuY9pyFl4rxL6ahP4vb6f2qY4Fc4RbJiPyBf7pFAmkbVWzoVZnyFN8Clyb8rd_OqBcvGyzkbCIFdE9JP6bGM8dPUOA9NPs26yaUD1sVkZp7htJd04Hcw-1Dhyphenhyphent8RS4lasYP68lEuzHwksisUwJYKRxz6kfPPiQZBJr49SEk6iUGSL8LzI-04/s1600/JioCinemaappLogo.jpeg",
+      "icon_url": "https://static.thearcweb.com/images/PROD/PROD-594ff280-6071-4cd5-85c0-d8be93abbfdb.png",
       "playlist_url": "https://zeotvyash.streamxlivenow.workers.dev",
       "cookie_url": ""
     },
     {
       "id": 8,
       "name": "Jio Hotstar",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH8_Ez8k9ftO8_kFHtia8K7sdPb77l_dk8dKcEV14NAieNQ_86hh7suPZdqhPcg7Bsc4_EXRoMa4r2o-JLW4iT3TfOzr7M9xHB8jrhC6mDB5m9_AsIOVcPpW4B7kmnBnvHdPJy5MccPejWlYYNDLvsnturRh__Y5Y7WeN1iHLcHw2-ERbN_3VN-JZIgd0/s1600/JioHotstarappLogo.jpeg",
+      "icon_url": "https://www.advanced-television.com/wp-content/uploads/2025/02/JioHotstar.png",
       "playlist_url": "https://jhs-makabosda.rtxcric.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
       "id": 9,
       "name": "VZY",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimXiknsghjiRml_N4kZmJskZ4XoW6wZyKF2fBUZKa30RXsHKjWOsgFCIfxoVeN-sSHtJV29dQZj7dqfCX7AlLdQwhsiK9fkCLmE8K6koGj8lp5mtpamLyR5MJ2_vwRwVoJvzCnAxwdGGahhgp6TlYq7IuFRU-2a13RWaI-d5RmAPuXJcr5e8Vl_f8QS40/s1600/VZYappLogo.jpeg",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwExDVukkNzb3EDYvzAFlEfkOJvAM6CxfcZy9gS4od_w&s=10",
       "playlist_url": "https://texbin.pages.dev/api/paste/vzy-playlist-m3u/raw",
       "cookie_url": ""
     },
