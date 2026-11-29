@@ -110,7 +110,7 @@
     {
       "id": 5,
       "name": "ZEE5 India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcz9tdNxt79YrU5u0E1IDF77srOCxUCrS8LocrCZWs6RfTW4X1sD8xH8zL4f04DsTTWelt98GRBi0BAS5bX2ve20r0Y8sHEBgmO9Uc0X9WxzN3pbPZSv7txPvWyF7KzFlQLzbak3SWUJJ-YpurNo5u1rQJqXrLI69ip35n90eusebyi9oPUKshFWeIMms/s1600/ZEE5Indialogo.png",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
       "playlist_url": "https://zee-tv-kabosda.rtxcric.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
@@ -222,9 +222,9 @@
     },
     {
       "id": 21,
-      "name": "24/7 Kids",
-      "icon_url": "https://static.vecteezy.com/system/resources/thumbnails/052/548/183/small_2x/kids-tv-logo-design-free-vector.jpg",
-      "playlist_url": "https://pastefy.app/W1p1VecD/raw",
+      "name": "Dangal TV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSevFgNTk3e7zJrZ4EtHOqgNX64N1XG-HE3BH1Zg1wVYilSpCDIaTYQ2SwiXvdGVoWti5m0hVLpYMz7o3XgqJafiUVcnreinHSQOznsW_ln8CGlEaIGEgHfG49hvQ1IKEbMdVU7VoooD3ZD3BAAQKrl4saOudYQS7cmndzVScBqCR_WPKhcEZHggIWbOA/s1600/dangaltv-logo.jpeg",
+      "playlist_url": "https://pastefy.app/Hs8GmG1R/raw",
       "cookie_url": ""
     }
   ],
