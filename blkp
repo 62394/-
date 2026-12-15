@@ -8,6 +8,7 @@
     "app.greyshirts.firewall",
     "com.reqable.android",
     "com.emanuelef.remote_capture",
-    "com.charles.proxy.app"
+    "com.charles.proxy.app",
+    "com.anetcapture.mock"
   ]
 }
