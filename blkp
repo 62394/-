@@ -9,6 +9,7 @@
     "com.reqable.android",
     "com.emanuelef.remote_capture",
     "com.charles.proxy.app",
-    "com.anetcapture.mock"
+    "com.anetcapture.mock",
+    "tech.httptoolkit.android.v1"
   ]
 }
