@@ -90,14 +90,14 @@
       "id": 2,
       "name": "JioTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcvUKR4uGCIEK-Qlawxv6mBi0pvNDa5LpL_oKz-MMv3gqyVy3z-GCM0IFE7JRAoydBoG0cGkDbXCNZPK8Diu3rRj5wBiHavqAFrIoxNAz7UCDmnVU14o5raGuzUuoKMolIsbARxp2mUqtXcRuSuoi4jtSKw0mSfS8nwEurhXj7zbGxqIKbRy8pgQMxkPmc/s1600/JioTV-logo.png",
-      "playlist_url": "https://shiny-lake-ee8e.braved.workers.dev/?ab54dt",
+      "playlist_url": "https://shiny-lake-ee8e.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 3,
       "name": "JioSTB",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhigW6T29w8bwG0b8b_MxxMbCxcKvSZicWyq1lYUk4BIvUD0KfhtwHFpBNtdUaHjQBgkdIgnYagmBBGwl-GAuCzm7DnyqG-4AdvR9k8J3uBcgLlx0IyX2P8YcmHsu8vW_ZnrKPqymmMBQYcIxhaBRbwtLZVQ9rNG0hn8XxcZ4yP9EQllkEB2ONM217Lx1Q/s1600/jiostblogo.jpg",
-      "playlist_url": "https://dawn-art-2a37.braved.workers.dev",
+      "playlist_url": "https://dawn-art-2a37.braveo.workers.dev",
       "cookie_url": ""
     },
     {
@@ -231,21 +231,21 @@
       "id": 22,
       "name": "Sony LIV",
       "icon_url": "https://cdn.dotpe.in/longtail/store-items/3681248/OUlLVlgQ.jpeg",
-      "playlist_url": "https://slvv-frost-cfdb.braved.workers.dev/?ab54dt",
+      "playlist_url": "https://slvv-frost-cfdb.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 23,
       "name": "ZEE 5",
       "icon_url": "https://m.media-amazon.com/images/I/51DI1Se1SQL._AC_UF894,1000_QL80_.jpg",
-      "playlist_url": "https://z5so-salad-1bc7.braved.workers.dev/?ab54dt",
+      "playlist_url": "https://z5so-salad-1bc7.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 24,
       "name": "Voot",
       "icon_url": "https://play-lh.googleusercontent.com/InSOp5thAKQxms_ZZfRVjefSQFX2_WDTR1B03C3zcmxftJUkOWC2c__ciwfFLwxT2G6aRQmjfMV28-tnV6dE0w",
-      "playlist_url": "https://vto-meadow-ecce.braved.workers.dev/?ab54dt",
+      "playlist_url": "https://vto-meadow-ecce.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     }
   ],
